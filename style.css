@@ -132,3 +132,25 @@ button:hover{box-shadow:0 0 18px rgba(120,228,220,.22);transform:translateY(-1px
 button:focus-visible,canvas:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
 footer{color:#9bc7c8}
 @media(max-width:600px){body{padding:10px}.game-wrapper{padding:12px}}
+
+
+/* Expedition HUD details: floating dock panels and readable control legends */
+.controls > div {
+  flex: 1 1 210px;
+  padding: 13px 15px;
+  border: 1px solid rgba(120,228,220,.2);
+  border-top: 2px solid rgba(255,139,131,.72);
+  border-radius: 6px;
+  background: linear-gradient(145deg,rgba(42,78,93,.42),rgba(12,27,42,.45));
+  transition: transform .2s ease,border-color .2s ease,background .2s ease;
+}
+.controls > div:hover {
+  transform: translateY(-3px);
+  border-color: rgba(120,228,220,.5);
+  background: linear-gradient(145deg,rgba(52,99,111,.5),rgba(12,27,42,.52));
+}
+.controls h3 { padding-bottom:8px; border-bottom:1px solid rgba(120,228,220,.16); }
+.controls p { line-height:1.7; }
+kbd { display:inline-block; min-width:25px; text-align:center; }
+footer { line-height:1.8; }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
