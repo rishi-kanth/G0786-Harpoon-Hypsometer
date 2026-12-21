@@ -115,3 +115,20 @@ footer {
         flex-direction: column;
     }
 }
+
+
+/* Vice City coastal expedition visual refresh */
+:root{color-scheme:dark;--coral:#ff8b83;--aqua:#78e4dc}
+body{background:radial-gradient(ellipse at 15% 8%,rgba(255,139,131,.18),transparent 34%),radial-gradient(ellipse at 88% 90%,rgba(65,178,190,.16),transparent 38%),linear-gradient(145deg,#101b2a,#132d3b 58%,#172638)}
+.game-wrapper{position:relative;overflow:hidden;border:1px solid rgba(120,228,220,.45);border-radius:10px;background:linear-gradient(155deg,rgba(24,47,62,.98),rgba(13,27,42,.98));box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 35px rgba(83,205,205,.09),inset 0 1px rgba(255,255,255,.08)}
+.game-wrapper:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#ff8b83,#f3b77d,#78e4dc,#a8a4ff)}
+h1{color:var(--coral);text-shadow:0 0 22px rgba(255,139,131,.25)}
+header p{color:#a4c8ce}.status{color:var(--aqua);text-shadow:0 0 12px rgba(120,228,220,.28)}
+canvas{border-color:rgba(120,228,220,.65);border-radius:5px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.controls{border-bottom:1px solid rgba(120,228,220,.18)}.controls h3{color:var(--coral)}.controls p{line-height:1.65}
+kbd{border-radius:4px;background:linear-gradient(#345365,#203c4d);border-color:#5e9eaa;box-shadow:0 2px 0 #0d1c27}
+button{border:1px solid rgba(120,228,220,.65);border-radius:5px;background:linear-gradient(135deg,#286174,#263d65);color:#e9ffff;padding:9px 15px;font:inherit;cursor:pointer;transition:.18s ease}
+button:hover{box-shadow:0 0 18px rgba(120,228,220,.22);transform:translateY(-1px)}
+button:focus-visible,canvas:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+footer{color:#9bc7c8}
+@media(max-width:600px){body{padding:10px}.game-wrapper{padding:12px}}
