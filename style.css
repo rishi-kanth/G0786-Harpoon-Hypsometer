@@ -348,3 +348,13 @@ button:focus-visible { border-color: var(--coral); box-shadow: 0 0 0 3px rgba(25
     .control-card { padding: 13px; }
     footer p { max-width: 70%; }
 }
+
+
+/* Polish small mobile typography */
+@media (max-width: 380px) {
+    body { padding: 10px 7px; }
+    .game-wrapper { padding: 10px; }
+    h1 { font-size: 19px; letter-spacing: .8px; }
+    .eyebrow { font-size: 7px; letter-spacing: 1px; }
+    .status { font-size: 9px; }
+}
