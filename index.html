@@ -1,52 +1,57 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G0786 - Harpoon Hypsometer</title>
+    <meta name="theme-color" content="#101b2a">
+    <meta name="description" content="Harpoon Hypsometer — an atmospheric sky-dock altitude expedition.">
+    <title>G0786 — Harpoon Hypsometer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <div class="game-wrapper">
     <header>
-        <div>
-            <h1>G0786: HARPOON HYPSOMETER</h1>
-            <p>SKY-WHALE CLOUD DOCKS // ALTITUDE EXPEDITION</p>
+        <div class="brand">
+            <span class="eyebrow">AERIAL CARTOGRAPHY DIVISION · FIELD UNIT 0786</span>
+            <h1>HARPOON <span>HYPSOMETER</span></h1>
+            <p>SKY-WHALE CLOUD DOCKS <span class="separator">/</span> ALTITUDE EXPEDITION</p>
         </div>
-        <div class="status">● EXPEDITION ACTIVE</div>
+        <div class="status"><span class="status-dot"></span> EXPEDITION ACTIVE</div>
     </header>
-
-    <div class="game-container">
-        <canvas id="gameCanvas" width="1000" height="620"></canvas>
-    </div>
-
-    <section class="controls">
-        <div>
-            <h3>WINCH CONTROLS</h3>
-            <p><kbd>W</kbd> / <kbd>↑</kbd> Raise tether</p>
-            <p><kbd>S</kbd> / <kbd>↓</kbd> Lower tether</p>
+    <main>
+        <div class="game-container" aria-label="Harpoon Hypsometer game area">
+            <canvas id="gameCanvas" width="1000" height="620" aria-label="Game canvas. Use W and S or arrow keys to control the winch, E to boil the tube, and Space to measure."></canvas>
         </div>
-
-        <div>
-            <h3>HYPSONOMETER CONTROLS</h3>
+    </main>
+    <section class="controls" aria-label="Game controls">
+        <div class="control-card">
+            <span class="card-index">01 / MOVEMENT</span>
+            <h3>WINCH CONTROLS</h3>
+            <p><kbd>W</kbd> <span class="key-divider">/</span> <kbd>↑</kbd> Raise tether</p>
+            <p><kbd>S</kbd> <span class="key-divider">/</span> <kbd>↓</kbd> Lower tether</p>
+        </div>
+        <div class="control-card">
+            <span class="card-index">02 / INSTRUMENT</span>
+            <h3>HYPSONOMETER</h3>
             <p><kbd>E</kbd> Hold to boil tube</p>
             <p><kbd>SPACE</kbd> Measure elevation</p>
         </div>
-
-        <div>
-            <h3>SYSTEM</h3>
+        <div class="control-card">
+            <span class="card-index">03 / SYSTEM</span>
+            <h3>EXPEDITION SYSTEM</h3>
             <p><kbd>R</kbd> Restart level</p>
-            <p>Mouse: Use machine buttons</p>
+            <p><span class="mouse-icon">⌖</span> Mouse: Machine buttons</p>
         </div>
     </section>
-
     <footer>
-        MEASURE THE SKY. SECURE THE TETHER. NEVER LOSE SIGHT OF THE DOCK.
+        <span>FIELD NOTE 0786</span>
+        <p>MEASURE THE SKY. SECURE THE TETHER. NEVER LOSE SIGHT OF THE DOCK.</p>
+        <span class="footer-status">SYSTEMS NOMINAL</span>
     </footer>
 </div>
-
 <script src="script.js"></script>
 </body>
 </html>
