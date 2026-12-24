@@ -281,3 +281,8 @@ body { font-kerning: normal; }
 
 /* Add subtle header divider */
 header { position: relative; padding-bottom: 17px; border-bottom: 1px solid rgba(120,228,220,.13); }
+
+
+/* Improve expedition eyebrow label */
+.eyebrow { text-transform: uppercase; opacity: .92; }
+.eyebrow::before { content: "✦"; margin-right: 8px; color: var(--coral); }
