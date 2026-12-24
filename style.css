@@ -309,3 +309,8 @@ canvas { image-rendering: auto; -webkit-tap-highlight-color: transparent; }
 
 /* Improve control card depth */
 .control-card { box-shadow: inset 0 1px rgba(255,255,255,.035), 0 5px 16px rgba(0,0,0,.08); }
+
+
+/* Differentiate control card accents */
+.control-card:nth-child(2) { border-top-color: rgba(120,228,220,.78); }
+.control-card:nth-child(3) { border-top-color: rgba(243,198,141,.78); }
