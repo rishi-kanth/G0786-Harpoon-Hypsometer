@@ -358,3 +358,11 @@ button:focus-visible { border-color: var(--coral); box-shadow: 0 0 0 3px rgba(25
     .eyebrow { font-size: 7px; letter-spacing: 1px; }
     .status { font-size: 9px; }
 }
+
+
+/* Add print-friendly expedition layout */
+@media print {
+    body { display: block; padding: 0; color: #111; background: #fff; }
+    .game-wrapper { width: 100%; border: 1px solid #999; box-shadow: none; background: #fff; }
+    .status, .control-card { print-color-adjust: exact; }
+}
