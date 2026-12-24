@@ -314,3 +314,7 @@ canvas { image-rendering: auto; -webkit-tap-highlight-color: transparent; }
 /* Differentiate control card accents */
 .control-card:nth-child(2) { border-top-color: rgba(120,228,220,.78); }
 .control-card:nth-child(3) { border-top-color: rgba(243,198,141,.78); }
+
+
+/* Refine control section labels */
+.card-index { font-size: 8px; letter-spacing: 2px; text-transform: uppercase; }
