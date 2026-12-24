@@ -296,3 +296,8 @@ h1 span { text-shadow: 0 0 18px rgba(255,145,136,.2); }
 /* Refine status indicator glow */
 .status { transition: border-color .2s ease, background .2s ease; }
 .status:hover { border-color: rgba(120,228,220,.55); background: rgba(31,91,91,.25); }
+
+
+/* Improve game viewport framing */
+.game-container { position: relative; isolation: isolate; }
+.game-container::after { content: ""; position: absolute; inset: 0; pointer-events: none; border: 1px solid rgba(255,255,255,.06); border-radius: inherit; }
