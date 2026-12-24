@@ -374,3 +374,9 @@ button:focus-visible { border-color: var(--coral); box-shadow: 0 0 0 3px rgba(25
     .control-card, .status, .game-container { border-color: rgba(180,245,240,.7); }
     .control-card p, footer p { color: #e0eeee; }
 }
+
+
+/* Add final surface and interaction refinements */
+a { color: var(--aqua); }
+:focus-visible { scroll-margin: 18px; }
+@media (hover: none) { .control-card:hover { transform: none; } kbd:hover { transform: none; } }
