@@ -272,3 +272,8 @@ body { font-kerning: normal; }
 /* Add custom selection colours */
 ::selection { color: #081923; background: var(--aqua); }
 ::-moz-selection { color: #081923; background: var(--aqua); }
+
+
+/* Refine the outer expedition frame */
+.game-wrapper { backdrop-filter: blur(12px); }
+@supports not (backdrop-filter: blur(12px)) { .game-wrapper { background-color: #102536; } }
