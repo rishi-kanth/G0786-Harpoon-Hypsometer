@@ -277,3 +277,7 @@ body { font-kerning: normal; }
 /* Refine the outer expedition frame */
 .game-wrapper { backdrop-filter: blur(12px); }
 @supports not (backdrop-filter: blur(12px)) { .game-wrapper { background-color: #102536; } }
+
+
+/* Add subtle header divider */
+header { position: relative; padding-bottom: 17px; border-bottom: 1px solid rgba(120,228,220,.13); }
