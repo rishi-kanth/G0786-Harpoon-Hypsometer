@@ -262,3 +262,8 @@ button:focus-visible, canvas:focus-visible { outline: 2px solid var(--coral); ou
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Polish page typography rendering */
+html { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+body { font-kerning: normal; }
