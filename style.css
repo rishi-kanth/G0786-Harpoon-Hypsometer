@@ -366,3 +366,11 @@ button:focus-visible { border-color: var(--coral); box-shadow: 0 0 0 3px rgba(25
     .game-wrapper { width: 100%; border: 1px solid #999; box-shadow: none; background: #fff; }
     .status, .control-card { print-color-adjust: exact; }
 }
+
+
+/* Respect increased contrast preferences */
+@media (prefers-contrast: more) {
+    :root { --muted: #d1e5e7; --muted-soft: #b0d1d6; --line: rgba(180,245,240,.55); }
+    .control-card, .status, .game-container { border-color: rgba(180,245,240,.7); }
+    .control-card p, footer p { color: #e0eeee; }
+}
