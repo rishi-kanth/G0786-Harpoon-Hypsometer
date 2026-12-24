@@ -301,3 +301,7 @@ h1 span { text-shadow: 0 0 18px rgba(255,145,136,.2); }
 /* Improve game viewport framing */
 .game-container { position: relative; isolation: isolate; }
 .game-container::after { content: ""; position: absolute; inset: 0; pointer-events: none; border: 1px solid rgba(255,255,255,.06); border-radius: inherit; }
+
+
+/* Add canvas display refinement */
+canvas { image-rendering: auto; -webkit-tap-highlight-color: transparent; }
