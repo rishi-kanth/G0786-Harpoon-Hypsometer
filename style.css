@@ -323,3 +323,8 @@ canvas { image-rendering: auto; -webkit-tap-highlight-color: transparent; }
 /* Add keyboard key interaction polish */
 kbd { transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
 kbd:hover { transform: translateY(-1px); border-color: var(--aqua); box-shadow: 0 3px 0 #0d1c27, 0 0 12px rgba(120,228,220,.12); }
+
+
+/* Improve footer metadata contrast */
+footer > span { font-size: 8px; letter-spacing: 1.35px; }
+.footer-status { text-shadow: 0 0 10px rgba(120,228,220,.25); }
